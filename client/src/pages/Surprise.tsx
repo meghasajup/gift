@@ -57,8 +57,8 @@ export default function Surprise() {
     })();
   };
 
-  const surpriseText = "You are the best gift I could ever ask for. Get ready for a special dinner tonight!";
-  const text = "Or replace this with your actual surprise coupon/message";
+  const surpriseText = "This is our 6th Valentine's Day together, and even though distance keeps us apart right now, nothing can weaken what we share. It hurts not having you beside me today, but I hold onto the hope that next year, we'll finally celebrate in each other's arms — no distance, just us. Forever yours 💖";
+  const text = "Love you soo much 😚😚🤗";
 
   return (
     <div className="min-h-screen flex items-center justify-center p-4 relative overflow-hidden bg-gradient-to-br from-rose-50 via-pink-50 to-purple-50">
@@ -268,7 +268,7 @@ export default function Surprise() {
                   className="mt-8 text-center"
                 >
                   <p className="font-handwriting text-xl md:text-2xl text-transparent bg-clip-text bg-gradient-to-r from-pink-600 to-rose-600">
-                    Tap to reveal your surprise
+                    Tap to reveal
                   </p>
                   <motion.div
                     animate={{
@@ -382,7 +382,7 @@ export default function Surprise() {
                 transition={{ delay: 0.5 }}
                 className="font-serif text-3xl md:text-5xl text-transparent bg-clip-text bg-gradient-to-r from-rose-600 via-pink-600 to-purple-600 mb-6"
               >
-                Surprise!
+                
               </motion.h2>
 
               {/* Decorative line */}

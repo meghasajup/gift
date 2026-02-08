@@ -8,7 +8,7 @@ export function Navigation() {
   const links = [
     { href: "/story", label: "Our Story" },
     { href: "/memories", label: "Memories" },
-    { href: "/surprise", label: "Surprise" },
+    { href: "/surprise", label: "Greeting" },
     { href: "/final", label: "For You" },
   ];
 

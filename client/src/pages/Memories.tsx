@@ -4,6 +4,27 @@ import { Loader2, Heart, Sparkles, ArrowRight } from "lucide-react";
 import { motion } from "framer-motion";
 import { Link } from "wouter";
 import { useEffect, memo } from "react";
+import img1 from "../images/img1.jpeg";
+import img2 from "../images/img2.jpeg";
+import img3 from "../images/img3.jpeg";
+import img4 from "../images/img4.jpeg";
+import img5 from "../images/img5.jpeg";
+import img6 from "../images/img6.jpeg";
+import img7 from "../images/img7.jpeg";
+import img8 from "../images/img8.jpeg";
+import img9 from "../images/img9.jpeg";
+import img10 from "../images/img10.jpeg";
+import img11 from "../images/img11.jpeg";
+import img12 from "../images/img12.jpeg";
+import img13 from "../images/img13.jpeg";
+import img14 from "../images/img14.jpeg";
+import img15 from "../images/img15.jpeg";
+import img17 from "../images/img17.jpeg";
+import img18 from "../images/img18.jpeg";
+import img20 from "../images/img20.jpeg";
+import img21 from "../images/img21.jpeg";
+import img22 from "../images/img22.jpeg";
+import img23 from "../images/img23.jpeg";
 
 // Memoized loading spinner
 const LoadingSpinner = memo(() => (
@@ -76,50 +97,128 @@ export default function Memories() {
   const displayMemories = (memories && memories.length > 0) ? memories : [
     {
       id: 1,
-      url: "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=800&q=80",
+      url: img1,
       type: "image",
-      caption: "The way you smile",
-      date: "Always",
       rotation: -2
     },
     {
       id: 2,
-      url: "https://images.unsplash.com/photo-1518199266791-5375a83190b7?w=800&q=80",
+      url: img2,
       type: "image",
-      caption: "Beautiful moments",
-      date: "Spring 2023",
       rotation: 3
     },
     {
       id: 3,
-      url: "https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?w=800&q=80",
+      url: img3,
       type: "image",
-      caption: "Never letting go",
-      date: "Forever",
       rotation: -4
     },
     {
       id: 4,
-      url: "https://images.unsplash.com/photo-1518199266791-5375a83190b7?w=800&q=80",
+      url: img4,
       type: "image",
-      caption: "Chasing sunsets",
-      date: "Summer Vacation",
       rotation: 2
     },
     {
       id: 5,
-      url: "https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?w=800&q=80",
+      url: img5,
       type: "image",
-      caption: "Surprises",
-      date: "Your Birthday",
       rotation: 5
     },
     {
       id: 6,
-      url: "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=800&q=80",
+      url: img6,
       type: "image",
-      caption: "Coffee dates",
-      date: "Every Weekend",
+      rotation: -3
+    },
+    {
+      id: 7,
+      url: img7,
+      type: "image",
+      rotation: -3
+    },
+    {
+      id: 8,
+      url: img8,
+      type: "image",
+      rotation: -3
+    },
+    {
+      id: 9,
+      url: img9,
+      type: "image",
+      rotation: -3
+    },
+    {
+      id: 10,
+      url: img10,
+      type: "image",
+      rotation: -3
+    },
+    {
+      id: 11,
+      url: img11,
+      type: "image",
+      rotation: -3
+    },
+    {
+      id: 12,
+      url: img12,
+      type: "image",
+      rotation: -3
+    },
+    {
+      id: 13,
+      url: img13,
+      type: "image",
+      rotation: -3
+    },
+    {
+      id: 14,
+      url: img14,
+      type: "image",
+      rotation: -3
+    },
+    {
+      id: 15,
+      url: img15,
+      type: "image",
+      rotation: -3
+    },
+    {
+      id: 17,
+      url: img17,
+      type: "image",
+      rotation: -3
+    },
+    {
+      id: 18,
+      url: img18,
+      type: "image",
+      rotation: -3
+    },
+    {
+      id: 20,
+      url: img20,
+      type: "image",
+      rotation: -3
+    },
+    {
+      id: 21,
+      url: img21,
+      type: "image",
+      rotation: -3
+    },
+    {
+      id: 22,
+      url: img22,
+      type: "image",
+      rotation: -3
+    },
+    {
+      id: 23,
+      url: img23,
+      type: "image",
       rotation: -3
     }
   ];

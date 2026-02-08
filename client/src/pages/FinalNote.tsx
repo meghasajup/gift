@@ -67,7 +67,7 @@ export default function FinalNote() {
     window.scrollTo({ top: 0, behavior: "instant" });
   }, []);
 
-  const fullText = "Loving you is not something I do—it's who I am. In every breath, every silence, every tomorrow, it's you. Happy Valentine's Day to the one my heart chose long before I ever understood love.";
+  const fullText = "You are the most precious blessing life has ever given me, the one my heart would choose over and over again in every lifetime. I love you more than words could ever express, and I miss you more than you can imagine. Happy Valentine’s Day, my love, my sweetest heart ❤️";
 
   // Optimized typing effect
   useEffect(() => {
