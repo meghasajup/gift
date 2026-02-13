@@ -222,8 +222,8 @@ export default function FinalNote() {
                 className="flex items-center justify-end gap-2"
               >
                 <Sparkles className="w-3 h-3 sm:w-4 sm:h-4 text-pink-400/60" />
-                <span className="font-serif text-xs sm:text-sm text-gray-500 italic">
-                  Valentine's Day {new Date().getFullYear()}
+                <span className="font-serif text-xs sm:text-sm text-black-500 italic">
+                  Thadiyan
                 </span>
               </motion.div>
             </motion.div>
